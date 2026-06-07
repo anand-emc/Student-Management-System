@@ -1,0 +1,104 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+}
+body{
+    background-color: white;
+}
+.container{
+    display: flex;
+}
+.sidebar{
+    width: 250px;
+    height: 100vh;
+    background-color: #0f172a;
+    color: white;
+    padding: 20px;
+}
+.sidebar h2{
+    margin-bottom: 30px;
+}
+.sidebar ul{
+     list-style: none;
+}
+.sidebar ul li{
+    margin: 15px 0;
+}
+.sidebar ul li a{
+    text-decoration: none;
+    color: white;display: block;
+    padding: 12px;
+    border-radius: 8px;
+}
+.content{
+    flex: 1;
+    padding: 20px;
+}
+.container h1{
+    margin-bottom: 20px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+.card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.student-box{
+    margin-bottom: 15px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+table th,table td{
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+.edit-btn{
+    background:#2563eb;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.delete-btn{
+    background:#ef4444;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+.edit-btn{
+    opacity: 0.8;
+}
+.delete-btn{
+    opacity: 0.8;
+}
+@media(max-width:768px){
+    .container{
+        flex-direction: column;
+    }
+    .sidebar{
+        width: 100%;
+        height: auto;
+    }
+    .cards{
+        grid-template-columns: 1fr;
+    }
+    table{
+        display: block;
+        overflow-x: auto;
+    }
+}
